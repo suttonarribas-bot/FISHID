@@ -1,0 +1,9 @@
+# Sample data only. Real regulations must be checked at the official FWC site: https://myfwc.com/fishing/saltwater/recreational/
+# This table is for demonstration purposes only and does not represent complete or current regulations.
+species,min_size_in,max_size_in,bag_limit,season_notes,source_url
+Red Snapper,16,,2,Season typically May-July, check FWC for exact dates,https://myfwc.com/fishing/saltwater/recreational/
+Grouper (Gag),24,,2,Closed Jan-Apr, check FWC for exact dates,https://myfwc.com/fishing/saltwater/recreational/
+Spanish Mackerel,12,,15,No closed season,https://myfwc.com/fishing/saltwater/recreational/
+King Mackerel,24,,2,No closed season,https://myfwc.com/fishing/saltwater/recreational/
+Spotted Seatrout,15,,5,Closed Feb-Mar in some areas, check FWC for exact dates,https://myfwc.com/fishing/saltwater/recreational/
+
