@@ -44,4 +44,3 @@ FISHID/
 ## License
 
 This is a class project for educational purposes.
-
